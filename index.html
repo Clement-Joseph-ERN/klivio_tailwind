@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="tailwind.config.js"></script>
+    <style>
+        @font-face {
+            font-family: 'flame';
+            src: url("font_style/flame_on/Flame\ on!.ttf");
+        }
+    </style>
+    <meta name="description" content="Développez vos compétences avec Klivio : formations en développement personnel (prise de parole, gestion du stress, leadership) accessibles 24h/24." />
+    <title>KLIVIO</title>
+</head>
+<body class="m-0 p-0 box-border">
+    <header class="flex flex-row w-full h-[84px] justify-around items-center text-white bg-primary">
+
+        <div class="lg:flex lg:flex-row lg:justify-center lg:items-aroud">
+            <div>
+                <img src="maquette/logo.png" alt="Logo KLIVIO" class=" w-[84px] lg:w-[40%]">
+            </div>
+            <a href="#" class="text-[14px] text-secondary hidden lg:block">Les formations</a>
+        </div>
+
+        <div class="hidden lg:block lg:flex-row lg:bg-transparent " >
+            <input type="text" placeholder="Rechercher">
+
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="17" y1="17" x2="22" y2="22" />
+            </svg>
+        </div>
+
+        <div class="hidden lg:block">
+            <a href="#" class="border">Connexion</a>
+            <a href="#" class="">Inscription</a>
+        </div>
+
+    <div class="group lg:hidden">
+
+        <input type="checkbox" id="menu-toggle" class="hidden">
+
+        <label for="menu-toggle" class="relative z-50 flex flex-col justify-between w-[20px] h-[20px] cursor-pointer group-has-[:checked]:[&>span:nth-child(1)]:translate-y-[8.5px] group-has-[:checked]:[&>span:nth-child(1)]:rotate-45 group-has-[:checked]:[&>span:nth-child(2)]:opacity-0 group-has-[:checked]:[&>span:nth-child(3)]:-translate-y-[8.5px] group-has-[:checked]:[&>span:nth-child(3)]:-rotate-45">
+            <span class="block h-[3px] w-full bg-secondary rounded transition-all duration-200"></span>
+            <span class="block h-[3px] w-full bg-secondary rounded transition-all duration-200"></span>
+            <span class="block h-[3px] w-full bg-secondary rounded transition-all duration-200"></span>
+        </label>
+
+        <ul class="hidden group-has-[:checked]:flex flex-col gap-4 absolute top-[72px] left-0 w-full bg-primary px-6 py-6 border-t text-center">
+            <li class="flex items-center justify-between border border-secondary rounded-md px-3 py-2 mb-1">
+                <input type="text" placeholder="Rechercher" class="bg-transparent text-secondary placeholder-[#A0E9B1] text-xs font-sans normal-case focus:outline-none w-full pr-2">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="text-secondary shrink-0">
+                    <circle cx="11" cy="11" r="8" />
+                    <line x1="17" y1="17" x2="22" y2="22" />
+                </svg>
+            </li>
+            <li><a href="#" class="block py-2 text-white text-xl font-Christ_candy">Les formations</a></li>
+            <li><a href="#" class="block py-2.5 text-lg bg-secondary text-black rounded-md">Connexion</a></li>
+            <li><a href="#" class="block py-2.5 text-lg bg-secondary text-black rounded-md hover:opacity-90 transition">Inscription</a></li>
+        </ul>
+
+    </div>
+        
+    </header>
+
+    <div class="bg-[linear-gradient(to_right,#A0E9B1D9,#04773bD9),url('maquette/bg-header.png')] bg-cover bg-center">
+        <div class="flex flex-col items-center justify-center gap-4 min-h-[375px] lg:min-h-[450px] px-6 text-center">
+            <h1 class="text-3xl lg:text-5xl font-black uppercase text-black">Klivio, l’allié de votre progression</h1>
+            <p class="text-base lg:text-xl text-black font-medium">LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</p>
+            
+            <div class="login_button px-4 py-2 rounded-md bg-white text-black font-flame uppercase">
+                <a href="#">En savoir plus</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex flex-col justify-center items-center bg-gradient-to-b from-secondary via-tertiary to-primary text-white">
+        <div class="flex flex-col justify-center items-center  w-[90%]">
+            <h2 class="flex my-1 items-center text-center bg-tertiary rounded-lg text-3xl py-[10px] px-[0]">Les formations populaires</h2>
+
+            <div class="flex flex-col text-white justify-around items-center leading-6 my-[10px]">
+                <div class="flex flex-col my-3">
+                    <div class="relative">
+                        <img src="maquette/img-course.png" alt="Image fond vert">
+                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                    </div>
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                        <h3>Parler en public</h3>
+                        <p>Sonia Lefèvre | Coach prise de parole</p>
+                        <p class="flex flex-row">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>
+                        <p>Gagnez en aisance et captez votre auditoire</p>
+                    </div>
+                </div>
+                <div class="flex flex-col my-3">
+                    <div class="relative">
+                        <img src="maquette/img-course.png" alt="Image fond vert">
+                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                    </div>
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                        <h3>Gérer le stress</h3>
+                        <p>Lucie Garnier | Formatrice</p>
+                        <p class="flex flex-row">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC7004D" stroke="#FFC7004D" stroke-width="2"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>
+                        <p>Apprenez à rester serein face aux défis</p>
+                    </div>
+                </div>
+                <div class="flex flex-col my-3">
+                    <div class="relative">
+                        <img src="maquette/img-course.png" alt="Image fond vert">
+                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                    </div>
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                        <h3>Travailler en équipe</h3>
+                        <p>David Moreau | Expert</p>
+                        <p class="flex flex-row">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>                         
+                        <p>Collaborez efficacement, même à distance</p>
+                    </div>
+                </div>
+                <div class="flex flex-col my-3">
+                    <div class="relative">
+                        <img src="maquette/img-course.png" alt="Image fond vert">
+                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                    </div>
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                        <h3>Gérer son temps</h3>
+                        <p>Claire Dumas | Coach organisation</p>
+                        <p class="flex flex-row">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC7004D" stroke="#FFC7004D" stroke-width="2"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>                         
+                        <p>Optimisez vos journées et gagnez en efficacité</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#" class="button v1">Voir plus de formations</a>
+    </div>
+
+    <div class="flex flex-col justify-center items-center bg-gradient-to-b from-primary via-tertiary to-secondary">
+        <div class="flex flex-col text-white justify-around items-center w-[90%]">
+            <h2 class="flex items-center text-center text-3xl py-[10px] px-[0]">Les formations récentes</h2>
+
+            <div class="container_card">
+                <div class="card_formation">
+                    <div class="relative">
+                        <img src="maquette/img-course.png" alt="Image fond vert">
+                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                    </div>
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                        <h3>Mieux communiquer</h3>
+                        <p>Julien Martel | Coach en comm.</p>
+                        <p class="flex flex-row">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>                        
+                        <p>Améliorez vos échanges et votre impact relationnel</p>
+                    </div>
+                </div>
+                <div class="card_formation">
+                    <div class="relative">
+                        <img src="maquette/img-course.png" alt="Image fond vert">
+                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                    </div>
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                        <h3>Maîtriser ses émotions</h3>
+                        <p>Amel Benali | Psy. du travail</p>
+                        <p class="flex flex-row">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>                       
+                        <p>Développez calme et intelligence émotionnelle</p>
+                    </div>
+                </div>
+                <div class="card_formation">
+                    <div class="relative">
+                        <img src="maquette/img-course.png" alt="Image fond vert">
+                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                    </div>
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                        <h3>Résoudre les problèmes</h3>
+                        <p>Thomas Rivière | Expert</p>
+                        <p class="flex flex-row">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC7004D" stroke="#FFC7004D" stroke-width="2"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>                       
+                        <p>Analysez, décidez et trouvez des solutions durables</p>
+                    </div>
+                </div>
+                <div class="card_formation">
+                    <div class="relative">
+                        <img src="maquette/img-course.png" alt="Image fond vert">
+                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                    </div>
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                        <h3>Leadership positif</h3>
+                        <p>Marc Nguyen | Consultant</p>
+                        <p class="flex flex-row">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC7004D" stroke="#FFC7004D" stroke-width="2"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>                       
+                        <p>Inspirez, motivez et fédérez votre équipe</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="#" class="flex bg-tertiary border-tertiary rounded lg text-white px-2 py-1 m-2">Voir plus de formations</a>
+    </div>
+
+    <div class="flex flex-col justify-center items-center text-center bg-gradient-to-b from-secondary to-white leading-8 py-5">
+        <h2 class="uppercase text-3xl">Avis clients</h2>
+
+        <div class="w-[90%]">
+            <div class="flex flex-col justify-center items-center text-start">
+                <img src="maquette/juliette.png" alt="Photo de profil de Juliette" class="rounded-full object-cover items-center">
+                <h3>Juliette</h3>
+                    <p class="flex flex-row">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                    </p>                 
+                    <p>J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire et la progression est motivante, parfait pour se former en autonomie.</p>
+            </div>
+
+            <div class="flex flex-col justify-center items-center text-start">
+                <img src="maquette/camille.png" alt="Photo de profil de Camille" class="rounded-full object-cover items-center">
+                <h3>Camille</h3>
+                    <p class="flex flex-row">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                    </p>                 
+                    <p>Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex flex-col items-center gap-4 py-6">
+    <div class="contents lg:block">
+        <h2 class="flex flex-row justify-center text-center text-3xl uppercase w-[90%]">Les avantages Klivio</h2>
+
+        <div class="flex flex-col gap-3 order-[3] w-[90%]">
+                <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" class="">
+                        <polyline points="3,17 9,11 13,15 21,7" />
+                        <polyline points="15,7 21,7 21,13" />
+                    </svg>
+                    <p>Suivi de sa progression</p>
+                </div>
+
+                <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 20h4L19 9l-4-4L4 16v4z" />
+                        <line x1="13" y1="7" x2="17" y2="11" />
+                    </svg>
+                    <p>Exercices et QCM pour la mise en pratique</p>
+                </div>
+
+                <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 3v12" />
+                        <polyline points="7,10 12,15 17,10" />
+                        <path d="M4 17v3h16v-3" />
+                    </svg>
+                    <p>Possibilité de télécharger/imprimer les formations</p>
+                </div>
+
+                <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="12,3 15,9 21,10 16.5,14.5 18,21 12,18 6,21 7.5,14.5 3,10 9,9" />
+                    </svg>
+                    <p>Contenu qualitatif et vérifié</p>
+                </div>
+
+                <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="9" />
+                        <polyline points="12,7 12,12 15,14" />
+                    </svg>
+                    <p>Suivi en autonomie, 24h/24, 7j/7</p>
+                </div>
+
+                <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 4h16v12H9l-5 4V4z" />
+                        <line x1="8" y1="10" x2="16" y2="10"/>
+                    </svg>
+                    <p>Espaces d’échanges dédiés pour poser ses questions sur les formations</p>
+                </div>
+             </div>
+        </div>
+        <img src="maquette/avantages.png" alt="Femme souriante travaillant sur un ordinateur portable dans un bureau coloré" class="flex order-[2] w-[90%] object-cover">
+
+    </div>
+
+    <div class="flex flex-col items-center gap-4 pb-6 bg-secondary">
+    <img src="maquette/become-author.png" alt="Femme souriante en visioconférence prenant des notes dans un cahier" class="order-[2] w-[90%] object-cover">
+
+    <div class="flex flex-col items-center gap-4 py-6 bg-gradient-to-b from-white to-secondary">
+        <h2 class="text-center uppercase text-3xl w-[90%]">Créez vos formations <span class="hidden lg:block">avec Klivio</span></h2>
+
+            <div class="flex flex-col gap-3 order-[3] w-[90%]">
+                <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="7" r="4" />
+                        <path d="M3 20c2-3 5-4 9-4s7 1 9 4" />
+                    </svg>
+                    <p>Commission unique, au pourcentage sur les ventes</p>
+                </div>
+
+                <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z" />
+                    </svg>
+                    <p>Mise en avant sur la plateforme</p>
+                </div>
+
+                <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 20h4L19 9l-4-4L4 16v4z" />
+                    </svg>
+                    <p>Contrôle total sur le cours : contenu, prix</p>
+                </div>
+
+                <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3" />
+                        <circle cx="12" cy="12" r="8" />
+                        <line x1="12" y1="2" x2="12" y2="4" />
+                        <line x1="12" y1="20" x2="12" y2="22" />
+                        <line x1="2" y1="12" x2="4" y2="12" />
+                        <line x1="20" y1="12" x2="22" y2="12" />
+                    </svg>
+                    <p>Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc.</p>
+                </div>
+
+                <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="3" />
+                        <circle cx="12" cy="10" r="3" />
+                        <path d="M7 18c1-2 3-3 5-3s4 1 5 3" />
+                    </svg>
+                    <p>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex flex-col items-center justify-center bg-gradient-to-b from-secondary via-primary to-primary text-white">
+        <div class="flex flex-col w-[90%]">
+            <div class="flex flex-col text-start leading-6 gap-2">
+                <h2 class="text-3xl self-center">À propos de Klivio</h2>
+                <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p>
+                <p>Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité.</p>
+            </div>
+
+            <div class="flex bg-gradient-to-t to-primary from-tertiary py-[50px] px-[30px]">
+                <img src="maquette/logo.png" alt="Logo KLIVIO">
+            </div>
+        </div>
+    </div>
+
+    <div id="contact">
+        <h2 class="title_nd">Nous contacter</h2>
+
+        <div class="container_form">
+            <div class="container_input">
+                <input type="text" id="firstName" placeholder="Nom" aria-label="Nom">
+
+                <input type="email" id="email" placeholder="Email" aria-label="Email">
+            </div>
+
+            <textarea id="message" placeholder="Votre message" aria-label="Message"></textarea>
+        </div>
+
+        <a href="#" class="button v1" id="send_button">Envoyer</a>
+    </div>
+
+    <footer class="footer">
+
+        <div class="up_footer">
+            <img id="logo_footer" src="maquette/logo.png" alt="logo KLIVIO">
+
+            <div class="container_mentions_legale">
+                <div class="mentions-legales-left">
+                    <div class="title_footer">
+                        <h3>Mentions légales</h3>
+                    </div>
+
+                    <div id="container_mentions_legale_left">
+                        <div class="logo_n_text_footer">
+                            <p>CGU</p>
+                        </div>
+                        <div class="logo_n_text_footer">
+                            <p>CGV</p>
+                        </div>
+                        <div class="logo_n_text_footer">
+                            <p>FAQ</p>
+                        </div>
+                        <div class="logo_n_text_footer">
+                            <p>Contact</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mentions-legales-right">
+                    <div class="title_footer">
+                        <h3>Coordonnées</h3>
+                    </div>
+                    <div id="container_mentions_legale_right">
+                        <div class="logo_n_text_footer">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z" />
+                                <circle cx="12" cy="9" r="2.5" />
+                            </svg>
+                            <p>1 place république, 75003 Paris</p>
+                        </div>
+                        <div class="logo_n_text_footer">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="7" y="2" width="10" height="20" rx="2" />
+                                <line x1="11" y1="18" x2="13" y2="18" />
+                            </svg>
+                            <p>01.02.03.04.05</p>
+                        </div>
+                        <div class="logo_n_text_footer">
+                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="5" width="18" height="14" rx="2" />
+                                <polyline points="3,7 12,13 21,7" />
+                            </svg>
+                            <p>contact@klivio.fr</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="log-in_container_footer">
+                <a href="#" class="login_button connexion">Connexion</a>
+                <a href="#" class="login_button inscription">Inscription</a>
+            </div>
+
+        </div>
+
+        <div class="bottom_footer">
+            <p>© Klivio - 2025</p>
+
+            <div id="container_bottom_footer">
+                <p>Suivez - nous</p>
+
+                <div class="outlink_footer">
+                    <a href="#" aria-label="Facebook de KLIVIO"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="X de KLIVIO"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Instagram de KLIVIO"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="LinkedIn de KLIVIO"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+
+    </footer>
+</body>
+</html>
