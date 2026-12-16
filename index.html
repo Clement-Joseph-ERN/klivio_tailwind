@@ -399,34 +399,34 @@
         </div>
     </div>
 
-    <div id="contact">
-        <h2 class="title_nd">Nous contacter</h2>
+    <div class="flex flex-col items-center justify-center py-3">
+        <h2 class="text-3xl m-2 uppercase">Nous contacter</h2>
 
-        <div class="container_form">
-            <div class="container_input">
-                <input type="text" id="firstName" placeholder="Nom" aria-label="Nom">
+        <div class="flex flex-col w-[90%] justify-center">
+            <div class="">
+                <input type="text" id="firstName" placeholder="Nom" aria-label="Nom" class="bg-transparent text-white outline-none placeholder-[#FFFFFF] placeholder:uppercase w-full p-1 my-2  border border-black rounded-sm py-2 bg-gradient-to-b from-tertiary to-primary">
 
-                <input type="email" id="email" placeholder="Email" aria-label="Email">
+                <input type="email" id="email" placeholder="Email" aria-label="Email" class="bg-transparent text-white outline-none placeholder-[#FFFFFF] placeholder:uppercase w-full p-1 my-2 border border-black rounded-sm py-2 bg-gradient-to-b from-tertiary to-primary">
             </div>
 
-            <textarea id="message" placeholder="Votre message" aria-label="Message"></textarea>
+            <textarea id="message" placeholder="Votre message" aria-label="Message" class="bg-transparent text-white outline-none placeholder-[#FFFFFF] placeholder:uppercase w-full p-1 my-2 border border-black rounded-sm py-2 bg-gradient-to-b from-tertiary to-primary h-[150px]"></textarea>
         </div>
 
-        <a href="#" class="button v1" id="send_button">Envoyer</a>
+        <a href="#" class="text-white text-center w-[90%] p-1 my-2 border border-secondary rounded-sm py-1 bg-tertiary">Envoyer</a>
     </div>
 
-    <footer class="footer">
+    <footer class="flex flex-col bg-primary py-5 text-white justify-center items-center ">
 
-        <div class="up_footer">
-            <img id="logo_footer" src="maquette/logo.png" alt="logo KLIVIO">
+        <div class="w-[70%]">
+            <img src="maquette/logo.png" alt="logo KLIVIO">
 
-            <div class="container_mentions_legale">
-                <div class="mentions-legales-left">
-                    <div class="title_footer">
-                        <h3>Mentions légales</h3>
+            <div class="flex flex-col justify-center items-center">
+                <div class="my-3">
+                    <div>
+                        <h3 class="uppercase text-center border-b border-white rounded-sm">Mentions légales</h3>
                     </div>
 
-                    <div id="container_mentions_legale_left">
+                    <div class="flex flex-col my-3 leading-7 justify-center items-center [&>svg]:shrink-0">
                         <div class="logo_n_text_footer">
                             <p>CGU</p>
                         </div>
@@ -442,26 +442,26 @@
                     </div>
                 </div>
 
-                <div class="mentions-legales-right">
-                    <div class="title_footer">
-                        <h3>Coordonnées</h3>
+                <div class="flex flex-col w-[70%]">
+                    <div>
+                        <h3  class="flex flex-col uppercase text-center border-b border-white rounded-sm">Coordonnées</h3>
                     </div>
-                    <div id="container_mentions_legale_right">
-                        <div class="logo_n_text_footer">
+                    <div class="flex flex-col my-1 leading-6 justify-center items-center">
+                        <div class="flex flex-row my-3 justify-center items-center [&>svg]:items-start gap-2 [&>svg]:shrink-0">
                             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z" />
                                 <circle cx="12" cy="9" r="2.5" />
                             </svg>
                             <p>1 place république, 75003 Paris</p>
                         </div>
-                        <div class="logo_n_text_footer">
+                        <div class="flex flex-row my-3 justify-center items-center [&>svg]:items-start gap-2 [&>svg]:shrink-0">
                             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
                                 <rect x="7" y="2" width="10" height="20" rx="2" />
                                 <line x1="11" y1="18" x2="13" y2="18" />
                             </svg>
                             <p>01.02.03.04.05</p>
                         </div>
-                        <div class="logo_n_text_footer">
+                        <div class="flex flex-row my-3 justify-center items-center [&>svg]:items-start gap-2 [&>svg]:shrink-0">
                             <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
                                 <rect x="3" y="5" width="18" height="14" rx="2" />
                                 <polyline points="3,7 12,13 21,7" />
@@ -472,14 +472,14 @@
                 </div>
             </div>
 
-            <div class="log-in_container_footer">
+            <div class="hidden">
                 <a href="#" class="login_button connexion">Connexion</a>
                 <a href="#" class="login_button inscription">Inscription</a>
             </div>
 
         </div>
 
-        <div class="bottom_footer">
+        <div class="hidden relative lg:flex">
             <p>© Klivio - 2025</p>
 
             <div id="container_bottom_footer">
