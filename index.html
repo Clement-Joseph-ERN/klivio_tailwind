@@ -5,282 +5,276 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="tailwind.config.js"></script>
-    <style>
-        @font-face {
-            font-family: 'flame';
-            src: url("font_style/flame_on/Flame\ on!.ttf");
-        }
-    </style>
     <meta name="description" content="Développez vos compétences avec Klivio : formations en développement personnel (prise de parole, gestion du stress, leadership) accessibles 24h/24." />
     <title>KLIVIO</title>
 </head>
 <body class="m-0 p-0 box-border">
-    <header class="flex flex-row w-full h-[84px] justify-around items-center text-white bg-primary">
+    <header class="flex flex-row w-full h-[84px] justify-around items-center text-white bg-primary lg:justify-between lg:px-[5%]">
 
-        <div class="lg:flex lg:flex-row lg:justify-center lg:items-aroud">
-            <div>
-                <img src="maquette/logo.png" alt="Logo KLIVIO" class=" w-[84px] lg:w-[40%]">
+        <div class="lg:flex lg:flex-row lg:justify-start lg:gap-8 lg:items-center w-auto lg:w-[25%] shrink-0">
+            <div class="shrink-0">
+                <img src="maquette/logo.png" alt="Logo KLIVIO" class="w-[84px] h-auto object-contain">
             </div>
-            <a href="#" class="text-[14px] text-secondary hidden lg:block">Les formations</a>
+            <a href="#" class="text-[14px] text-secondary hidden lg:flex flex-row justify-center items-center uppercase">Les formations</a>
         </div>
 
-        <div class="hidden lg:block lg:flex-row lg:bg-transparent " >
-            <input type="text" placeholder="Rechercher">
+        <div class="hidden lg:flex justify-between items-center border border-secondary rounded-lg py-1 px-3 w-[35%]">
+            <input type="text" placeholder="Rechercher" class="bg-transparent text-secondary placeholder-[#A0E9B1] outline-none pr-2 w-full">
 
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="shrink-0">
                 <circle cx="11" cy="11" r="8" />
                 <line x1="17" y1="17" x2="22" y2="22" />
             </svg>
         </div>
 
-        <div class="hidden lg:block">
-            <a href="#" class="border">Connexion</a>
-            <a href="#" class="">Inscription</a>
+        <div class="hidden lg:flex flex-row gap-3 w-[25%] justify-end items-center">
+            <a href="#" class="border border-white rounded-md py-1 px-4 bg-tertiary">Connexion</a>
+            <a href="#" class="border border-secondary rounded-md py-1 px-4 bg-white text-primary">Inscription</a>
         </div>
 
-    <div class="group lg:hidden">
+        <div class="group lg:hidden">
 
-        <input type="checkbox" id="menu-toggle" class="hidden">
+            <input type="checkbox" id="menu-toggle" class="hidden">
 
-        <label for="menu-toggle" class="relative z-50 flex flex-col justify-between w-[20px] h-[20px] cursor-pointer group-has-[:checked]:[&>span:nth-child(1)]:translate-y-[8.5px] group-has-[:checked]:[&>span:nth-child(1)]:rotate-45 group-has-[:checked]:[&>span:nth-child(2)]:opacity-0 group-has-[:checked]:[&>span:nth-child(3)]:-translate-y-[8.5px] group-has-[:checked]:[&>span:nth-child(3)]:-rotate-45">
-            <span class="block h-[3px] w-full bg-secondary rounded transition-all duration-200"></span>
-            <span class="block h-[3px] w-full bg-secondary rounded transition-all duration-200"></span>
-            <span class="block h-[3px] w-full bg-secondary rounded transition-all duration-200"></span>
-        </label>
+            <label for="menu-toggle" class="relative z-50 flex flex-col justify-between w-[20px] h-[20px] cursor-pointer group-has-[:checked]:[&>span:nth-child(1)]:translate-y-[8.5px] group-has-[:checked]:[&>span:nth-child(1)]:rotate-45 group-has-[:checked]:[&>span:nth-child(2)]:opacity-0 group-has-[:checked]:[&>span:nth-child(3)]:-translate-y-[8.5px] group-has-[:checked]:[&>span:nth-child(3)]:-rotate-45">
+                <span class="block h-[3px] w-full bg-secondary rounded transition-all duration-200"></span>
+                <span class="block h-[3px] w-full bg-secondary rounded transition-all duration-200"></span>
+                <span class="block h-[3px] w-full bg-secondary rounded transition-all duration-200"></span>
+            </label>
 
-        <ul class="hidden group-has-[:checked]:flex flex-col gap-4 absolute top-[72px] left-0 w-full bg-primary px-6 py-6 border-t text-center">
-            <li class="flex items-center justify-between border border-secondary rounded-md px-3 py-2 mb-1">
-                <input type="text" placeholder="Rechercher" class="bg-transparent text-secondary placeholder-[#A0E9B1] text-xs font-sans normal-case focus:outline-none w-full pr-2">
-                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="text-secondary shrink-0">
-                    <circle cx="11" cy="11" r="8" />
-                    <line x1="17" y1="17" x2="22" y2="22" />
-                </svg>
-            </li>
-            <li><a href="#" class="block py-2 text-white text-xl font-Christ_candy">Les formations</a></li>
-            <li><a href="#" class="block py-2.5 text-lg bg-secondary text-black rounded-md">Connexion</a></li>
-            <li><a href="#" class="block py-2.5 text-lg bg-secondary text-black rounded-md hover:opacity-90 transition">Inscription</a></li>
-        </ul>
+            <ul class="hidden group-has-[:checked]:flex flex-col gap-4 absolute top-[72px] left-0 w-full bg-primary px-6 py-6 border-t text-center">
+                <li class="flex items-center justify-between border border-secondary rounded-md px-3 py-2 mb-1">
+                    <input type="text" placeholder="Rechercher" class="bg-transparent text-secondary placeholder-[#A0E9B1] text-xs font-sans normal-case focus:outline-none w-full pr-2">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" class="text-secondary shrink-0">
+                        <circle cx="11" cy="11" r="8" />
+                        <line x1="17" y1="17" x2="22" y2="22" />
+                    </svg>
+                </li>
+                <li><a href="#" class="block py-2 text-white text-xl">Les formations</a></li>
+                <li><a href="#" class="block py-2.5 text-lg bg-secondary text-black rounded-md">Connexion</a></li>
+                <li><a href="#" class="block py-2.5 text-lg bg-secondary text-black rounded-md hover:opacity-90 transition">Inscription</a></li>
+            </ul>
 
-    </div>
-        
+        </div>
+
     </header>
 
     <div class="bg-[linear-gradient(to_right,#A0E9B1D9,#04773bD9),url('maquette/bg-header.png')] bg-cover bg-center">
         <div class="flex flex-col items-center justify-center gap-4 min-h-[375px] lg:min-h-[450px] px-6 text-center">
             <h1 class="text-3xl lg:text-5xl font-black uppercase text-black">Klivio, l’allié de votre progression</h1>
             <p class="text-base lg:text-xl text-black font-medium">LES MEILLEURES FORMATIONS SUR LE DÉVELOPPEMENT PERSONNEL</p>
-            
-            <div class="login_button px-4 py-2 rounded-md bg-white text-black font-flame uppercase">
+
+            <div class="px-4 py-2 rounded-md bg-white text-black font-flame uppercase">
                 <a href="#">En savoir plus</a>
             </div>
         </div>
     </div>
 
-    <div class="flex flex-col justify-center items-center bg-gradient-to-b from-secondary via-tertiary to-primary text-white">
-        <div class="flex flex-col justify-center items-center  w-[90%]">
-            <h2 class="flex my-1 items-center text-center bg-tertiary rounded-lg text-3xl py-[10px] px-[0]">Les formations populaires</h2>
+    <div class="flex flex-col justify-center items-center bg-gradient-to-b from-secondary via-tertiary to-primary text-white lg:py-6">
+        <div class="flex flex-col justify-center items-center w-[90%]">
+            <h2 class="flex my-1 items-center text-center bg-tertiary rounded-lg text-3xl py-[10px] px-0 lg:my-2 lg:self-start lg:text-start lg:bg-transparent">Les formations populaires</h2>
 
-            <div class="flex flex-col text-white justify-around items-center leading-6 my-[10px]">
-                <div class="flex flex-col my-3">
+            <div class="flex flex-col lg:flex-row justify-around lg:justify-between items-center lg:items-stretch w-full leading-6 my-[10px]">
+                <div class="flex flex-col lg:w-[23%] my-3">
                     <div class="relative">
-                        <img src="maquette/img-course.png" alt="Image fond vert">
-                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                        <img src="maquette/img-course.png" alt="Image fond vert" class="lg:w-full">
+                        <p class="flex border justify-around bg-primary border-primary rounded-xl w-[95px] py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
                     </div>
-                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7 flex-1 lg:px-2">
                         <h3>Parler en public</h3>
                         <p>Sonia Lefèvre | Coach prise de parole</p>
                         <p class="flex flex-row">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
                         </p>
                         <p>Gagnez en aisance et captez votre auditoire</p>
                     </div>
                 </div>
-                <div class="flex flex-col my-3">
+                <div class="flex flex-col lg:w-[23%] my-3">
                     <div class="relative">
-                        <img src="maquette/img-course.png" alt="Image fond vert">
-                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                        <img src="maquette/img-course.png" alt="Image fond vert" class="lg:w-full">
+                        <p class="flex border justify-around bg-primary border-primary rounded-xl w-[95px] py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
                     </div>
-                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7 flex-1 lg:px-2">
                         <h3>Gérer le stress</h3>
                         <p>Lucie Garnier | Formatrice</p>
                         <p class="flex flex-row">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC7004D" stroke="#FFC7004D" stroke-width="2"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
                         </p>
                         <p>Apprenez à rester serein face aux défis</p>
                     </div>
                 </div>
-                <div class="flex flex-col my-3">
+                <div class="flex flex-col lg:w-[23%] my-3">
                     <div class="relative">
-                        <img src="maquette/img-course.png" alt="Image fond vert">
-                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                        <img src="maquette/img-course.png" alt="Image fond vert" class="lg:w-full">
+                        <p class="flex border justify-around bg-primary border-primary rounded-xl w-[95px] py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
                     </div>
-                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7 flex-1 lg:px-2">
                         <h3>Travailler en équipe</h3>
                         <p>David Moreau | Expert</p>
                         <p class="flex flex-row">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                        </p>                         
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>
                         <p>Collaborez efficacement, même à distance</p>
                     </div>
                 </div>
-                <div class="flex flex-col my-3">
+                <div class="flex flex-col lg:w-[23%] my-3">
                     <div class="relative">
-                        <img src="maquette/img-course.png" alt="Image fond vert">
-                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                        <img src="maquette/img-course.png" alt="Image fond vert" class="lg:w-full">
+                        <p class="flex border justify-around bg-primary border-primary rounded-xl w-[95px] py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
                     </div>
-                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7 flex-1 lg:px-2">
                         <h3>Gérer son temps</h3>
                         <p>Claire Dumas | Coach organisation</p>
                         <p class="flex flex-row">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC7004D" stroke="#FFC7004D" stroke-width="2"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                        </p>                         
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>
                         <p>Optimisez vos journées et gagnez en efficacité</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <a href="#" class="button v1">Voir plus de formations</a>
+        <a href="#" class="flex bg-tertiary rounded text-white font-flame uppercase px-2 py-1 m-2 lg:px-4 lg:py-2">Voir plus de formations</a>
     </div>
 
-    <div class="flex flex-col justify-center items-center bg-gradient-to-b from-primary via-tertiary to-secondary">
+    <div class="flex flex-col justify-center items-center bg-gradient-to-b from-primary via-tertiary to-secondary lg:py-6">
         <div class="flex flex-col text-white justify-around items-center w-[90%]">
-            <h2 class="flex items-center text-center text-3xl py-[10px] px-[0]">Les formations récentes</h2>
+            <h2 class="flex items-center text-center text-3xl py-[10px] px-0 lg:self-start lg:text-start">Les formations récentes</h2>
 
-            <div class="container_card">
-                <div class="card_formation">
+            <div class="flex flex-col lg:flex-row justify-around lg:justify-between items-center lg:items-stretch w-full leading-6 my-[10px]">
+                <div class="flex flex-col lg:w-[23%] my-3">
                     <div class="relative">
-                        <img src="maquette/img-course.png" alt="Image fond vert">
-                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                        <img src="maquette/img-course.png" alt="Image fond vert" class="lg:w-full">
+                        <p class="flex border justify-around bg-primary border-primary rounded-xl w-[95px] py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
                     </div>
-                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7 flex-1 lg:px-2">
                         <h3>Mieux communiquer</h3>
                         <p>Julien Martel | Coach en comm.</p>
                         <p class="flex flex-row">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                        </p>                        
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>
                         <p>Améliorez vos échanges et votre impact relationnel</p>
                     </div>
                 </div>
-                <div class="card_formation">
+                <div class="flex flex-col lg:w-[23%] my-3">
                     <div class="relative">
-                        <img src="maquette/img-course.png" alt="Image fond vert">
-                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                        <img src="maquette/img-course.png" alt="Image fond vert" class="lg:w-full">
+                        <p class="flex border justify-around bg-primary border-primary rounded-xl w-[95px] py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
                     </div>
-                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7 flex-1 lg:px-2">
                         <h3>Maîtriser ses émotions</h3>
                         <p>Amel Benali | Psy. du travail</p>
                         <p class="flex flex-row">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                        </p>                       
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>
                         <p>Développez calme et intelligence émotionnelle</p>
                     </div>
                 </div>
-                <div class="card_formation">
+                <div class="flex flex-col lg:w-[23%] my-3">
                     <div class="relative">
-                        <img src="maquette/img-course.png" alt="Image fond vert">
-                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                        <img src="maquette/img-course.png" alt="Image fond vert" class="lg:w-full">
+                        <p class="flex border justify-around bg-primary border-primary rounded-xl w-[95px] py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
                     </div>
-                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7 flex-1 lg:px-2">
                         <h3>Résoudre les problèmes</h3>
                         <p>Thomas Rivière | Expert</p>
                         <p class="flex flex-row">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC7004D" stroke="#FFC7004D" stroke-width="2"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                        </p>                       
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>
                         <p>Analysez, décidez et trouvez des solutions durables</p>
                     </div>
                 </div>
-                <div class="card_formation">
+                <div class="flex flex-col lg:w-[23%] my-3">
                     <div class="relative">
-                        <img src="maquette/img-course.png" alt="Image fond vert">
-                        <p class="flex text-center border justify-around bg-primary border-primary rounded-xl w-[95px]  py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
+                        <img src="maquette/img-course.png" alt="Image fond vert" class="lg:w-full">
+                        <p class="flex border justify-around bg-primary border-primary rounded-xl w-[95px] py-[2px] text-sm absolute bottom-[-10px] right-[8px]">15,99 € <s>60 €</s></p>
                     </div>
-                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7">
+                    <div class="bg-tertiary rounded-lg my-3 py-2 px-1 leading-7 flex-1 lg:px-2">
                         <h3>Leadership positif</h3>
                         <p>Marc Nguyen | Consultant</p>
                         <p class="flex flex-row">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC7004D" stroke="#FFC7004D" stroke-width="2"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                        </p>                       
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#FFC700"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                        </p>
                         <p>Inspirez, motivez et fédérez votre équipe</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <a href="#" class="flex bg-tertiary border-tertiary rounded lg text-white px-2 py-1 m-2">Voir plus de formations</a>
+        <a href="#" class="flex bg-tertiary rounded text-white font-flame uppercase px-2 py-1 m-2 lg:px-4 lg:py-2">Voir plus de formations</a>
     </div>
 
-    <div class="flex flex-col justify-center items-center text-center bg-gradient-to-b from-secondary to-white leading-8 py-5">
-        <h2 class="uppercase text-3xl">Avis clients</h2>
+    <div class="flex flex-col justify-center items-center text-center bg-gradient-to-b from-secondary to-white leading-8 py-5 lg:py-8">
+        <h2 class="uppercase text-3xl text-black lg:mb-6">Avis clients</h2>
 
-        <div class="w-[90%]">
-            <div class="flex flex-col justify-center items-center text-start">
-                <img src="maquette/juliette.png" alt="Photo de profil de Juliette" class="rounded-full object-cover items-center">
-                <h3>Juliette</h3>
-                    <p class="flex flex-row">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                    </p>                 
-                    <p>J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire et la progression est motivante, parfait pour se former en autonomie.</p>
+        <div class="w-[90%] lg:flex lg:flex-row lg:justify-between">
+            <div class="flex flex-col justify-center items-center lg:items-start text-start lg:w-[45%]">
+                <img src="maquette/juliette.png" alt="Photo de profil de Juliette" class="rounded-full object-cover lg:mb-2">
+                <h3 class="text-black lg:font-bold">Juliette</h3>
+                <p class="flex flex-row lg:my-1">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                </p>
+                <p class="text-black">J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire et la progression est motivante, parfait pour se former en autonomie.</p>
             </div>
 
-            <div class="flex flex-col justify-center items-center text-start">
-                <img src="maquette/camille.png" alt="Photo de profil de Camille" class="rounded-full object-cover items-center">
-                <h3>Camille</h3>
-                    <p class="flex flex-row">
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                            <svg viewBox="0 0 24 24" width="16" height="16" fill="yellow"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
-                    </p>                 
-                    <p>Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.</p>
+            <div class="flex flex-col justify-center items-center lg:items-start text-start lg:w-[45%]">
+                <img src="maquette/camille.png" alt="Photo de profil de Camille" class="rounded-full object-cover lg:mb-2">
+                <h3 class="text-black lg:font-bold">Camille</h3>
+                <p class="flex flex-row lg:my-1">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="#A16207"><polygon points="12,2 15.1,8.3 22,9.3 17,14.1 18.2,21 12,17.8 5.8,21 7,14.1 2,9.3 8.9,8.3" /></svg>
+                </p>
+                <p class="text-black">Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.</p>
             </div>
         </div>
     </div>
 
-    <div class="flex flex-col items-center gap-4 py-6">
-    <div class="contents lg:block">
-        <h2 class="flex flex-row justify-center text-center text-3xl uppercase w-[90%]">Les avantages Klivio</h2>
+    <div class="flex flex-col lg:flex-row items-center lg:justify-between lg:px-[5%] gap-4 py-6 lg:py-10">
+        <div class="contents lg:block lg:w-[45%]">
+            <h2 class="flex flex-row justify-center lg:justify-start text-center lg:text-start text-3xl uppercase w-[90%] lg:w-full lg:mb-6">Les avantages Klivio</h2>
 
-        <div class="flex flex-col gap-3 order-[3] w-[90%]">
+            <div class="flex flex-col gap-3 order-[3] w-[90%] lg:w-full">
                 <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
-                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" class="">
+                    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
                         <polyline points="3,17 9,11 13,15 21,7" />
                         <polyline points="15,7 21,7 21,13" />
                     </svg>
@@ -322,23 +316,23 @@
                 <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
                     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="M4 4h16v12H9l-5 4V4z" />
-                        <line x1="8" y1="10" x2="16" y2="10"/>
+                        <line x1="8" y1="10" x2="16" y2="10" />
                     </svg>
                     <p>Espaces d’échanges dédiés pour poser ses questions sur les formations</p>
                 </div>
-             </div>
+            </div>
         </div>
-        <img src="maquette/avantages.png" alt="Femme souriante travaillant sur un ordinateur portable dans un bureau coloré" class="flex order-[2] w-[90%] object-cover">
 
+        <img src="maquette/avantages.png" alt="Femme souriante travaillant sur un ordinateur portable dans un bureau coloré" class="order-[2] w-[90%] lg:w-[45%] object-cover">
     </div>
 
-    <div class="flex flex-col items-center gap-4 pb-6 bg-secondary">
-    <img src="maquette/become-author.png" alt="Femme souriante en visioconférence prenant des notes dans un cahier" class="order-[2] w-[90%] object-cover">
+    <div class="flex flex-col lg:flex-row items-center lg:justify-between lg:px-[5%] gap-4 pb-6 lg:py-10 bg-secondary">
+        <img src="maquette/become-author.png" alt="Femme souriante en visioconférence prenant des notes dans un cahier" class="order-[2] lg:order-[0] w-[90%] lg:w-[45%] object-cover">
 
-    <div class="flex flex-col items-center gap-4 py-6 bg-gradient-to-b from-white to-secondary">
-        <h2 class="text-center uppercase text-3xl w-[90%]">Créez vos formations <span class="hidden lg:block">avec Klivio</span></h2>
+        <div class="flex flex-col items-center lg:items-start gap-4 py-6 lg:w-[45%] bg-gradient-to-b lg:bg-none from-white to-secondary">
+            <h2 class="text-center lg:text-start uppercase text-3xl w-[90%] lg:w-full text-black">Créez vos formations <span class="hidden lg:block">avec Klivio</span></h2>
 
-            <div class="flex flex-col gap-3 order-[3] w-[90%]">
+            <div class="flex flex-col gap-3 w-[90%] lg:w-full text-black">
                 <div class="flex flex-row items-start gap-3 [&>svg]:shrink-0">
                     <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
                         <circle cx="12" cy="7" r="4" />
@@ -385,84 +379,76 @@
         </div>
     </div>
 
-    <div class="flex flex-col items-center justify-center bg-gradient-to-b from-secondary via-primary to-primary text-white">
-        <div class="flex flex-col w-[90%]">
-            <div class="flex flex-col text-start leading-6 gap-2">
-                <h2 class="text-3xl self-center">À propos de Klivio</h2>
+    <div class="flex flex-col items-center justify-center bg-gradient-to-b from-tertiary via-primary to-primary text-white">
+        <div class="flex flex-col lg:flex-row w-[90%] lg:w-full">
+            <div class="flex flex-col text-start leading-6 gap-2 lg:w-1/2 lg:px-[5%] lg:py-12 lg:justify-center">
+                <h2 class="text-3xl self-center lg:self-start lg:uppercase lg:mb-2">À propos de Klivio</h2>
                 <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p>
                 <p>Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité.</p>
             </div>
 
-            <div class="flex bg-gradient-to-t to-primary from-tertiary py-[50px] px-[30px]">
+            <div class="flex bg-gradient-to-t to-primary from-tertiary py-[50px] px-[30px] lg:w-1/2 lg:justify-center lg:items-center">
                 <img src="maquette/logo.png" alt="Logo KLIVIO">
             </div>
         </div>
     </div>
 
-    <div class="flex flex-col items-center justify-center py-3">
+    <div class="flex flex-col items-center justify-center py-3 lg:py-8">
         <h2 class="text-3xl m-2 uppercase">Nous contacter</h2>
 
-        <div class="flex flex-col w-[90%] justify-center">
-            <div class="">
-                <input type="text" id="firstName" placeholder="Nom" aria-label="Nom" class="bg-transparent text-white outline-none placeholder-[#FFFFFF] placeholder:uppercase w-full p-1 my-2  border border-black rounded-sm py-2 bg-gradient-to-b from-tertiary to-primary">
+        <div class="flex flex-col w-[90%] lg:w-[80%] justify-center">
+            <div class="lg:flex lg:flex-row lg:gap-8">
+                <input type="text" id="firstName" placeholder="Nom" aria-label="Nom" class="text-white placeholder-[#FFFFFF] placeholder:uppercase w-full px-1 py-2 my-2 border border-black rounded-sm bg-gradient-to-b from-tertiary to-primary outline-none lg:px-3">
 
-                <input type="email" id="email" placeholder="Email" aria-label="Email" class="bg-transparent text-white outline-none placeholder-[#FFFFFF] placeholder:uppercase w-full p-1 my-2 border border-black rounded-sm py-2 bg-gradient-to-b from-tertiary to-primary">
+                <input type="email" id="email" placeholder="Email" aria-label="Email" class="text-white placeholder-[#FFFFFF] placeholder:uppercase w-full px-1 py-2 my-2 border border-black rounded-sm bg-gradient-to-b from-tertiary to-primary outline-none lg:px-3">
             </div>
 
-            <textarea id="message" placeholder="Votre message" aria-label="Message" class="bg-transparent text-white outline-none placeholder-[#FFFFFF] placeholder:uppercase w-full p-1 my-2 border border-black rounded-sm py-2 bg-gradient-to-b from-tertiary to-primary h-[150px]"></textarea>
+            <textarea id="message" placeholder="Votre message" aria-label="Message" class="text-white placeholder-[#FFFFFF] placeholder:uppercase w-full px-1 py-2 my-2 border border-black rounded-sm bg-gradient-to-b from-tertiary to-primary h-[150px] lg:h-[200px] outline-none lg:px-3"></textarea>
         </div>
 
-        <a href="#" class="text-white text-center w-[90%] p-1 my-2 border border-secondary rounded-sm py-1 bg-tertiary">Envoyer</a>
+        <a href="#" class="text-white text-center w-[90%] lg:w-[20%] p-1 my-2 border border-secondary rounded-sm bg-tertiary lg:p-2">Envoyer</a>
     </div>
 
-    <footer class="flex flex-col bg-primary py-5 text-white justify-center items-center ">
+    <footer class="flex flex-col bg-primary py-5 lg:py-4 text-white justify-center items-center">
 
-        <div class="w-[70%]">
-            <img src="maquette/logo.png" alt="logo KLIVIO">
+        <div class="w-[70%] lg:w-[90%] lg:flex lg:flex-row lg:justify-between lg:items-start">
+            <img src="maquette/logo.png" alt="logo KLIVIO" class="lg:w-[120px] lg:h-auto lg:mt-1">
 
-            <div class="flex flex-col justify-center items-center">
-                <div class="my-3">
+            <div class="flex flex-col lg:flex-row justify-center items-center lg:items-start lg:gap-16">
+                <div class="my-3 lg:my-0">
                     <div>
-                        <h3 class="uppercase text-center border-b border-white rounded-sm">Mentions légales</h3>
+                        <h3 class="uppercase text-center lg:text-start border-b border-white rounded-sm">Mentions légales</h3>
                     </div>
 
-                    <div class="flex flex-col my-3 leading-7 justify-center items-center [&>svg]:shrink-0">
-                        <div class="logo_n_text_footer">
-                            <p>CGU</p>
-                        </div>
-                        <div class="logo_n_text_footer">
-                            <p>CGV</p>
-                        </div>
-                        <div class="logo_n_text_footer">
-                            <p>FAQ</p>
-                        </div>
-                        <div class="logo_n_text_footer">
-                            <p>Contact</p>
-                        </div>
+                    <div class="flex flex-col my-3 lg:my-2 leading-7 lg:leading-6 justify-center items-center lg:items-start lg:text-sm">
+                        <p>CGU</p>
+                        <p>CGV</p>
+                        <p>FAQ</p>
+                        <p>Contact</p>
                     </div>
                 </div>
 
-                <div class="flex flex-col w-[70%]">
+                <div class="flex flex-col w-[70%] lg:w-auto">
                     <div>
-                        <h3  class="flex flex-col uppercase text-center border-b border-white rounded-sm">Coordonnées</h3>
+                        <h3 class="uppercase text-center lg:text-start border-b border-white rounded-sm">Coordonnées</h3>
                     </div>
-                    <div class="flex flex-col my-1 leading-6 justify-center items-center">
-                        <div class="flex flex-row my-3 justify-center items-center [&>svg]:items-start gap-2 [&>svg]:shrink-0">
-                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                    <div class="flex flex-col my-1 leading-6 lg:leading-5 justify-center items-center lg:items-start lg:text-sm">
+                        <div class="flex flex-row my-3 lg:my-1 justify-center items-center gap-2 [&>svg]:shrink-0">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
                                 <path d="M12 21s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z" />
                                 <circle cx="12" cy="9" r="2.5" />
                             </svg>
                             <p>1 place république, 75003 Paris</p>
                         </div>
-                        <div class="flex flex-row my-3 justify-center items-center [&>svg]:items-start gap-2 [&>svg]:shrink-0">
-                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <div class="flex flex-row my-3 lg:my-1 justify-center items-center gap-2 [&>svg]:shrink-0">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
                                 <rect x="7" y="2" width="10" height="20" rx="2" />
                                 <line x1="11" y1="18" x2="13" y2="18" />
                             </svg>
                             <p>01.02.03.04.05</p>
                         </div>
-                        <div class="flex flex-row my-3 justify-center items-center [&>svg]:items-start gap-2 [&>svg]:shrink-0">
-                            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                        <div class="flex flex-row my-3 lg:my-1 justify-center items-center gap-2 [&>svg]:shrink-0">
+                            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
                                 <rect x="3" y="5" width="18" height="14" rx="2" />
                                 <polyline points="3,7 12,13 21,7" />
                             </svg>
@@ -472,25 +458,44 @@
                 </div>
             </div>
 
-            <div class="hidden">
-                <a href="#" class="login_button connexion">Connexion</a>
-                <a href="#" class="login_button inscription">Inscription</a>
+            <div class="hidden lg:flex lg:flex-col lg:gap-2 lg:text-center lg:w-[130px]">
+                <a href="#" class="border border-white rounded-md py-1 px-4 bg-tertiary text-sm">Connexion</a>
+                <a href="#" class="border border-secondary rounded-md py-1 px-4 bg-white text-primary text-sm">Inscription</a>
             </div>
-
         </div>
 
-        <div class="hidden relative lg:flex">
+        <div class="hidden lg:flex lg:flex-row lg:justify-between lg:items-center lg:w-[90%] lg:mt-4 lg:pt-3 lg:border-t lg:border-secondary text-sm">
             <p>© Klivio - 2025</p>
 
-            <div id="container_bottom_footer">
+            <div class="flex flex-row items-center gap-3">
                 <p>Suivez - nous</p>
 
-                <div class="outlink_footer">
-                    <a href="#" aria-label="Facebook de KLIVIO"><i class="fa-brands fa-facebook"></i></a>
-                    <a href="#" aria-label="X de KLIVIO"><i class="fa-brands fa-x-twitter"></i></a>
-                    <a href="#" aria-label="Instagram de KLIVIO"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#" aria-label="LinkedIn de KLIVIO"><i class="fa-brands fa-linkedin"></i></a>
-                </div>
+                <a href="#" aria-label="Facebook de KLIVIO">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 3h-2a4 4 0 0 0-4 4v3H6v4h3v7h4v-7h3l1-4h-4V7a1 1 0 0 1 1-1h2V3z" />
+                    </svg>
+                </a>
+                <a href="#" aria-label="X de KLIVIO">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="4" y1="4" x2="20" y2="20" />
+                        <line x1="20" y1="4" x2="4" y2="20" />
+                    </svg>
+                </a>
+                <a href="#" aria-label="Instagram de KLIVIO">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="5" />
+                        <circle cx="12" cy="12" r="4" />
+                        <circle cx="17.5" cy="6.5" r="0.5" />
+                    </svg>
+                </a>
+                <a href="#" aria-label="LinkedIn de KLIVIO">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                        <line x1="8" y1="11" x2="8" y2="16" />
+                        <circle cx="8" cy="8" r="0.5" />
+                        <path d="M12 16v-5m0 2c0-1.5 1-2 2-2s2 .5 2 2v3" />
+                    </svg>
+                </a>
             </div>
         </div>
 
